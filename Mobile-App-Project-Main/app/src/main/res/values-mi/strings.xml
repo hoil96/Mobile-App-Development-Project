@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ĀWHINA</string>
+    <string name="app_title">Tere Āwhina</string>
+    <string name="app_subTitle">Awhi Whānau, Awhi Iwi</string>
+
+    <string name="home_title">Kāinga</string>
+    <string name="about_title">Mō</string>
+    <string name="contacts_title">Ngā Hoapā</string>
+    <string name="profile_title">Kōtaha</string>
+</resources>
